@@ -12,7 +12,7 @@ export default function CartaoPergunta({ pergunta, aoProximo }) {
       </div>
 
       <button onClick={aoProximo}>
-        Próxima pergunta →
+        Próxima pergunta
       </button>
     </section>
   );
